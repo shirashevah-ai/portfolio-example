@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>גלריה ושואוריל</title>
+  <meta name="description" content="גלריה ושואוריל">
+  <meta property="og:title" content="גלריה ושואוריל">
+  <meta property="og:description" content="גלריה ושואוריל">
+  <!-- TODO: create assets/img/og.jpg (1200x630) and make og:image an absolute URL once the github.io address is set -->
+  <meta property="og:image" content="assets/img/og.jpg">
+  <meta property="og:locale" content="he_IL">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">דלגי לתוכן</a>
+
+  <!-- HEADER:START -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-name" href="index.html">שירה שבח</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">תפריט</button>
+      <nav class="site-nav" id="site-nav" aria-label="ניווט ראשי">
+        <ul>
+          <li><a href="index.html">דף הבית</a></li>
+          <li><a href="acting.html">משחק</a></li>
+          <li><a href="gallery.html" aria-current="page">גלריה ושואוריל</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <!-- HEADER:END -->
+
+  <main id="main">
+
+    <section class="page-head container">
+      <h1>גלריה ושואוריל</h1>
+    </section>
+
+    <section class="section container reveal" aria-label="שואוריל" style="padding-block-start:0">
+      <div class="frame">
+        <div class="video">
+          <iframe src="https://www.youtube-nocookie.com/embed/bfiqUVGz2n8" title="שואוריל" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container reveal" aria-label="תמונות" id="photos">
+      <ul class="polaroids">
+        <li class="polaroid tilt-a">
+          <a href="#photo-1">
+            <img src="assets/img/gallery-1-thumb.jpg" width="480" height="720" loading="lazy" alt="שירה שבח בחולצה שחורה בכתפיות דקות, מביטה אל המצלמה על רקע קיר אפור">
+          </a>
+          <p class="photo-credit">צילום: דוד אבידור</p>
+        </li>
+        <li class="polaroid tilt-b">
+          <a href="#photo-2">
+            <img src="assets/img/gallery-2-thumb.jpg" width="480" height="720" loading="lazy" alt="שירה שבח בחולצת פשתן בהירה, מביטה הצידה על רקע קיר אפור">
+          </a>
+          <p class="photo-credit">צילום: דוד אבידור</p>
+        </li>
+        <li class="polaroid tilt-a">
+          <a href="#photo-3">
+            <img src="assets/img/gallery-3-thumb.jpg" width="480" height="720" loading="lazy" alt="שירה שבח בחולצה כחולה, מביטה אל המצלמה מעבר לכתף">
+          </a>
+          <p class="photo-credit">צילום: דוד אבידור</p>
+        </li>
+        <li class="polaroid tilt-b">
+          <a href="#photo-4">
+            <img src="assets/img/gallery-4-thumb.jpg" width="480" height="720" loading="lazy" alt="שירה שבח בחולצה שחורה בכתפיות דקות, מביטה ישר אל המצלמה">
+          </a>
+          <p class="photo-credit">צילום: דוד אבידור</p>
+        </li>
+        <li class="polaroid tilt-a">
+          <a href="#photo-5">
+            <img src="assets/img/gallery-5-thumb.jpg" width="608" height="720" loading="lazy" alt="שירה שבח בבגדים שחורים, יושבת ומשעינה את ראשה על ידה על רקע שחור">
+          </a>
+          <p class="photo-credit">צילום: קליה ליטמן כהן</p>
+        </li>
+        <li class="polaroid tilt-b">
+          <a href="#photo-6">
+            <img src="assets/img/gallery-6-thumb.jpg" width="480" height="720" loading="lazy" alt="שירה שבח צוחקת, כורעת על הרצפה, בצילום שחור-לבן">
+          </a>
+          <p class="photo-credit">צילום: קליה ליטמן כהן</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Enlarged photos: CSS-only lightbox (opens via the #photo-N anchor, closes via the link) -->
+    <div class="lightbox" id="photo-1">
+      <a class="lightbox-close" href="#photos">סגירה</a>
+      <img src="assets/img/gallery-1.jpg" width="1066" height="1600" loading="lazy" alt="שירה שבח בחולצה שחורה בכתפיות דקות, מביטה אל המצלמה על רקע קיר אפור">
+      <p>צילום: דוד אבידור</p>
+    </div>
+    <div class="lightbox" id="photo-2">
+      <a class="lightbox-close" href="#photos">סגירה</a>
+      <img src="assets/img/gallery-2.jpg" width="1066" height="1600" loading="lazy" alt="שירה שבח בחולצת פשתן בהירה, מביטה הצידה על רקע קיר אפור">
+      <p>צילום: דוד אבידור</p>
+    </div>
+    <div class="lightbox" id="photo-3">
+      <a class="lightbox-close" href="#photos">סגירה</a>
+      <img src="assets/img/gallery-3.jpg" width="1066" height="1600" loading="lazy" alt="שירה שבח בחולצה כחולה, מביטה אל המצלמה מעבר לכתף">
+      <p>צילום: דוד אבידור</p>
+    </div>
+    <div class="lightbox" id="photo-4">
+      <a class="lightbox-close" href="#photos">סגירה</a>
+      <img src="assets/img/gallery-4.jpg" width="1066" height="1600" loading="lazy" alt="שירה שבח בחולצה שחורה בכתפיות דקות, מביטה ישר אל המצלמה">
+      <p>צילום: דוד אבידור</p>
+    </div>
+    <div class="lightbox" id="photo-5">
+      <a class="lightbox-close" href="#photos">סגירה</a>
+      <img src="assets/img/gallery-5.jpg" width="1350" height="1600" loading="lazy" alt="שירה שבח בבגדים שחורים, יושבת ומשעינה את ראשה על ידה על רקע שחור">
+      <p>צילום: קליה ליטמן כהן</p>
+    </div>
+    <div class="lightbox" id="photo-6">
+      <a class="lightbox-close" href="#photos">סגירה</a>
+      <img src="assets/img/gallery-6.jpg" width="912" height="1368" loading="lazy" alt="שירה שבח צוחקת, כורעת על הרצפה, בצילום שחור-לבן">
+      <p>צילום: קליה ליטמן כהן</p>
+    </div>
+
+  </main>
+
+  <!-- FOOTER:START -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2 aria-hidden="true">מייל</h2>
+          <p><a href="mailto:shira.shevah@gmail.com">shira.shevah@gmail.com</a></p>
+        </div>
+        <div>
+          <h2 aria-hidden="true">סוכנות</h2>
+          <p><a href="https://www.yuligroup.com/clients/shira-shevah/">יולי גרופ</a></p>
+          <p><a href="tel:+97236963030" dir="ltr">+972-3-696-3030</a> · <a href="mailto:info@yuligroup.com" dir="ltr">INFO@YULIGROUP.COM</a></p>
+        </div>
+        <div>
+          <h2 aria-hidden="true">רשתות</h2>
+          <ul>
+            <li><a href="https://www.instagram.com/shira_shevah/">Instagram</a></li>
+            <li><a href="https://www.tiktok.com/@shira.shevach">TikTok</a></li>
+            <li><a href="https://www.facebook.com/shira.shevah.9">Facebook</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright">© 2026 שירה שבח</p>
+    </div>
+  </footer>
+  <!-- FOOTER:END -->
+
+  <script src="assets/js/menu.js" defer></script>
+</body>
+</html>
